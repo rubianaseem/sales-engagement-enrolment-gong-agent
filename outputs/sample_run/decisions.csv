@@ -1,0 +1,34 @@
+email,contact_id,company,decision,play,owner_email,score,signal_types,tz,tz_source
+aria.patel@lumenforge.example,C-1032,Lumenforge,EXCLUDE:SUPPRESSED,high_intent_pricing,alex.morgan@acmeco.example,77.0,['pricing_page'],Europe/London,contact
+ava.clark@cobaltworks.example,C-1023,Cobaltworks,EXCLUDE:COOLDOWN,high_intent_pricing,alex.morgan@acmeco.example,77.0,['pricing_page'],Europe/Amsterdam,contact
+ben.carter@harbourpoint.example,C-1011,Harbour Point,EXCLUDE:ACTIVE_IN_SEQUENCE,event_follow_up,priya.shah@acmeco.example,70.0,['webinar_attended'],Europe/Dublin,contact
+chloe.ward@quarryhill.example,C-1026,Quarry Hill,REVIEW:POSSIBLE_DUPLICATE,event_follow_up,alex.morgan@acmeco.example,66.0,['webinar_attended'],Europe/Berlin,contact
+daniel.reed@brightlane.example,C-1028,Brightlane,REVIEW:QUARANTINED_TEXT,high_intent_pricing,alex.morgan@acmeco.example,84.0,['pricing_page'],Europe/London,contact
+ella.hart@brightlane.example,C-1001,Brightlane,ENROL:high_intent_pricing,high_intent_pricing,alex.morgan@acmeco.example,85.0,['pricing_page'],Europe/London,contact
+emma.davis@larchmont.example,C-1019,Larchmont,REVIEW:MAILBOX_MISSING,event_follow_up,chris.evans@acmeco.example,69.0,['webinar_attended'],Europe/London,contact
+ethan.hall@redfernhealth.example,C-1025,Redfern Health,REVIEW:PROVIDER_RECORD_MISSING,high_intent_pricing,alex.morgan@acmeco.example,76.0,['pricing_page'],Europe/London,contact
+felix.wong@stonebridge.example,C-1015,Stonebridge,ENROL:competitive_displacement,competitive_displacement,alex.morgan@acmeco.example,70.0,['pricing_page'],Asia/Singapore,contact
+grace.kim@ferncastle.example,C-1008,Ferncastle,EXCLUDE:BOUNCED,event_follow_up,alex.morgan@acmeco.example,70.0,['webinar_attended'],Europe/London,contact
+hannah.lee@stonebridge.example,C-1016,Stonebridge,ENROL:event_follow_up,event_follow_up,jordan.lee@acmeco.example,68.0,['webinar_attended'],Asia/Singapore,contact
+henry.fox@lumenforge.example,C-1033,Lumenforge,WAITLIST:SENDER_CAP,intent_general,alex.morgan@acmeco.example,66.0,['g2_category_intent'],Europe/London,contact
+isla.morris@pinecrest.example,C-1029,Pinecrest,EXCLUDE:SUPPRESSED,intent_general,jordan.lee@acmeco.example,71.0,['g2_category_intent'],America/Denver,contact
+ivy.nguyen@harbourpoint.example,C-1010,Harbour Point,EXCLUDE:ACTIVE_IN_SEQUENCE,high_intent_pricing,alex.morgan@acmeco.example,82.0,['pricing_page'],Europe/Dublin,contact
+jack.wilson@larchmont.example,C-1018,Larchmont,REVIEW:SENDER_DEPARTED,high_intent_pricing,sam.taylor@acmeco.example,81.0,['pricing_page'],Europe/London,contact
+jade.ross@vantagemill.example,C-1034,Vantage Mill,REVIEW:OWNER_CONFLICT,high_intent_pricing,alex.morgan@acmeco.example,80.0,['pricing_page'],Europe/London,contact
+kai.berg@northwindsignals.example,C-1030,Northwind Signals,EXCLUDE:SUPPRESSED,high_intent_pricing,alex.morgan@acmeco.example,83.0,['pricing_page'],Europe/Berlin,contact
+leo.martin@kestrelbio.example,C-1013,Kestrel Bio,HOLD:RECENT_CONVERSATION,high_intent_pricing,alex.morgan@acmeco.example,79.0,['pricing_page'],Europe/London,contact
+liam.scott@cobaltworks.example,C-1022,Cobaltworks,NO_ACTION:LOW_SIGNAL,,alex.morgan@acmeco.example,0,['pricing_page'],Europe/Amsterdam,contact
+lily.chen@tallyworks.example,C-1006,Tallyworks,ENROL:high_intent_pricing,high_intent_pricing,priya.shah@acmeco.example,90.0,['pricing_page'],America/New_York,contact
+lucas.green@meadowsoft.example,C-1031,Meadowsoft,EXCLUDE:SUPPRESSED,high_intent_pricing,jordan.lee@acmeco.example,70.0,['pricing_page'],America/New_York,contact
+marco.ricci@quarryhill.example,C-1003,Quarry Hill,ENROL:competitive_displacement,competitive_displacement,alex.morgan@acmeco.example,78.0,['competitor_comparison'],Europe/Berlin,country
+maya.singh@pinecrest.example,C-1014,Pinecrest,EXCLUDE:DEFER_REQUESTED,competitive_displacement,jordan.lee@acmeco.example,74.0,['competitor_comparison'],America/Denver,contact
+mia.lopez@redfernhealth.example,C-1024,Redfern Health,REVIEW:TIMEZONE_UNKNOWN,trial_assist,jordan.lee@acmeco.example,73.0,"['pricing_page', 'product_trial_started']",,unknown
+nina.okafor@tallyworks.example,C-1004,Tallyworks,ENROL:trial_assist,trial_assist,priya.shah@acmeco.example,72.0,['product_trial_started'],America/Chicago,contact
+noah.james@westerly.example,C-1020,Westerly,REVIEW:CADENCE_PERMISSION,champion_job_change,jordan.lee@acmeco.example,82.0,['job_change'],America/Los_Angeles,contact
+olivia.brown@westerly.example,C-1021,Westerly,NO_ACTION:LOW_SIGNAL,,jordan.lee@acmeco.example,0,['g2_category_intent'],America/Los_Angeles,contact
+owen.price@tallyworks.example,C-1005,Tallyworks,WAITLIST:ACCOUNT_CAP,event_follow_up,priya.shah@acmeco.example,65.0,['webinar_attended'],America/Chicago,contact
+raj.patel@ferncastle.example,C-1007,Ferncastle,EXCLUDE:SUPPRESSED,high_intent_pricing,alex.morgan@acmeco.example,80.0,['pricing_page'],Europe/London,contact
+ruby.hayes@lumenforge.example,C-1036,Lumenforge,ENROL:high_intent_pricing,high_intent_pricing,alex.morgan@acmeco.example,74.0,['pricing_page'],Europe/London,contact
+sophie.turner@gmail.com,C-1017,Freelance,REVIEW:PERSONAL_EMAIL,high_intent_pricing,alex.morgan@acmeco.example,75.0,['pricing_page'],Europe/London,contact
+tom.baker@oakridge-logistics.example,C-1009,Oakridge Logistics,EXCLUDE:CUSTOMER,high_intent_pricing,alex.morgan@acmeco.example,88.0,['pricing_page'],Europe/London,contact
+zoe.adams@kestrelbio.example,C-1012,Kestrel Bio,HOLD:OPEN_DEAL,high_intent_pricing,alex.morgan@acmeco.example,91.0,['pricing_page'],Europe/London,contact

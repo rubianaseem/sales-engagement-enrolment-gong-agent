@@ -1,0 +1,8 @@
+# SYNTHETIC DATA. Global do-not-contact list (emails and whole domains).
+type,value,reason
+domain,northwindsignals.example,competitor
+email,former.client@ferncastle.example,legal request
+domain,@contoso-engage.example,competitor (leading @ in export)
+email, Legal.Hold@Larchmont.example ,legal hold (mixed case and spaces)
+email,ex.employee@acmeco.example,internal
+domain,fabrikam-reach.example,competitor

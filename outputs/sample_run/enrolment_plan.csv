@@ -1,0 +1,8 @@
+email,company,provider,sequence_name,play,reasons,owner,first_touch_not_before,contact_id,item_id
+ella.hart@brightlane.example,Brightlane,outreach,OB - Pricing intent (3 steps),high_intent_pricing,SIGNAL:pricing_page:85,alex.morgan@acmeco.example,2026-11-16T09:00:00Z,C-1001,outreach:2001:301
+felix.wong@stonebridge.example,Stonebridge,outreach,OB - Competitive displacement,competitive_displacement,GONG_COMPETITOR:Northwind Signals,alex.morgan@acmeco.example,2026-11-16T01:00:00Z,C-1015,outreach:2015:302
+hannah.lee@stonebridge.example,Stonebridge,salesloft,Event follow-up,event_follow_up,SIGNAL:webinar_attended:68,jordan.lee@acmeco.example,2026-11-16T01:00:00Z,C-1016,salesloft:3016:704
+lily.chen@tallyworks.example,Tallyworks,salesloft,Pricing intent,high_intent_pricing,SIGNAL:pricing_page:90,priya.shah@acmeco.example,2026-11-16T14:00:00Z,C-1006,salesloft:3003:701
+marco.ricci@quarryhill.example,Quarry Hill,outreach,OB - Competitive displacement,competitive_displacement,SIGNAL:competitor_comparison:78,alex.morgan@acmeco.example,2026-11-16T08:00:00Z,C-1003,outreach:2002:302
+nina.okafor@tallyworks.example,Tallyworks,salesloft,Trial assist,trial_assist,SIGNAL:product_trial_started:72,priya.shah@acmeco.example,2026-11-16T15:00:00Z,C-1004,salesloft:3001:703
+ruby.hayes@lumenforge.example,Lumenforge,outreach,OB - Pricing intent (3 steps),high_intent_pricing,SIGNAL:pricing_page:74,alex.morgan@acmeco.example,2026-11-16T09:00:00Z,C-1036,outreach:2036:301

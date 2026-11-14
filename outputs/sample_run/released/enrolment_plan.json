@@ -1,0 +1,279 @@
+{
+  "exported_at": "2026-11-14T08:30:00Z",
+  "generated_at": "2026-11-14T10:00:00Z",
+  "items": [
+    {
+      "contact_id": "C-1001",
+      "first_touch_not_before": "2026-11-16T09:00:00Z",
+      "item_id": "outreach:2001:301",
+      "mailbox_id": "11",
+      "owner": "alex.morgan@acmeco.example",
+      "person_id": "2001",
+      "play": "high_intent_pricing",
+      "provider": "outreach",
+      "reasons": [
+        "SIGNAL:pricing_page:85"
+      ],
+      "sequence_id": "301",
+      "sequence_name": "OB - Pricing intent (3 steps)",
+      "subject": "e_306d61e61457ef09"
+    },
+    {
+      "contact_id": "C-1015",
+      "first_touch_not_before": "2026-11-16T01:00:00Z",
+      "item_id": "outreach:2015:302",
+      "mailbox_id": "11",
+      "owner": "alex.morgan@acmeco.example",
+      "person_id": "2015",
+      "play": "competitive_displacement",
+      "provider": "outreach",
+      "reasons": [
+        "GONG_COMPETITOR:Northwind Signals"
+      ],
+      "sequence_id": "302",
+      "sequence_name": "OB - Competitive displacement",
+      "subject": "e_52ea6ebaaadbdf3c"
+    },
+    {
+      "contact_id": "C-1016",
+      "first_touch_not_before": "2026-11-16T01:00:00Z",
+      "item_id": "salesloft:3016:704",
+      "owner": "jordan.lee@acmeco.example",
+      "person_id": "3016",
+      "play": "event_follow_up",
+      "provider": "salesloft",
+      "reasons": [
+        "SIGNAL:webinar_attended:68"
+      ],
+      "sequence_id": "704",
+      "sequence_name": "Event follow-up",
+      "subject": "e_b2413cb1db6ec7c9",
+      "user_id": "9003"
+    },
+    {
+      "contact_id": "C-1006",
+      "first_touch_not_before": "2026-11-16T14:00:00Z",
+      "item_id": "salesloft:3003:701",
+      "owner": "priya.shah@acmeco.example",
+      "person_id": "3003",
+      "play": "high_intent_pricing",
+      "provider": "salesloft",
+      "reasons": [
+        "SIGNAL:pricing_page:90"
+      ],
+      "sequence_id": "701",
+      "sequence_name": "Pricing intent",
+      "subject": "e_212c3514f79dc41d",
+      "user_id": "9002"
+    },
+    {
+      "contact_id": "C-1003",
+      "first_touch_not_before": "2026-11-16T08:00:00Z",
+      "item_id": "outreach:2002:302",
+      "mailbox_id": "11",
+      "owner": "alex.morgan@acmeco.example",
+      "person_id": "2002",
+      "play": "competitive_displacement",
+      "provider": "outreach",
+      "reasons": [
+        "SIGNAL:competitor_comparison:78"
+      ],
+      "sequence_id": "302",
+      "sequence_name": "OB - Competitive displacement",
+      "subject": "e_540ddd18052f7e85"
+    },
+    {
+      "contact_id": "C-1004",
+      "first_touch_not_before": "2026-11-16T15:00:00Z",
+      "item_id": "salesloft:3001:703",
+      "owner": "priya.shah@acmeco.example",
+      "person_id": "3001",
+      "play": "trial_assist",
+      "provider": "salesloft",
+      "reasons": [
+        "SIGNAL:product_trial_started:72"
+      ],
+      "sequence_id": "703",
+      "sequence_name": "Trial assist",
+      "subject": "e_5c1a4d7c1567f9da",
+      "user_id": "9002"
+    },
+    {
+      "contact_id": "C-1036",
+      "first_touch_not_before": "2026-11-16T09:00:00Z",
+      "item_id": "outreach:2036:301",
+      "mailbox_id": "11",
+      "owner": "alex.morgan@acmeco.example",
+      "person_id": "2036",
+      "play": "high_intent_pricing",
+      "provider": "outreach",
+      "reasons": [
+        "SIGNAL:pricing_page:74"
+      ],
+      "sequence_id": "301",
+      "sequence_name": "OB - Pricing intent (3 steps)",
+      "subject": "e_7847a46fd1a19673"
+    }
+  ],
+  "note": "Proposed only. Demo approval is not permission to enrol anyone in a real tool.",
+  "plan_version": "enrolment_plan.v1",
+  "policy_version": "enrolment_policy.v1",
+  "provider_requests": [
+    {
+      "headers": {
+        "Content-Type": "application/vnd.api+json"
+      },
+      "json": {
+        "data": {
+          "relationships": {
+            "mailbox": {
+              "data": {
+                "id": 11,
+                "type": "mailbox"
+              }
+            },
+            "prospect": {
+              "data": {
+                "id": 2001,
+                "type": "prospect"
+              }
+            },
+            "sequence": {
+              "data": {
+                "id": 301,
+                "type": "sequence"
+              }
+            }
+          },
+          "type": "sequenceState"
+        }
+      },
+      "method": "POST",
+      "path": "/api/v2/sequenceStates"
+    },
+    {
+      "headers": {
+        "Content-Type": "application/vnd.api+json"
+      },
+      "json": {
+        "data": {
+          "relationships": {
+            "mailbox": {
+              "data": {
+                "id": 11,
+                "type": "mailbox"
+              }
+            },
+            "prospect": {
+              "data": {
+                "id": 2015,
+                "type": "prospect"
+              }
+            },
+            "sequence": {
+              "data": {
+                "id": 302,
+                "type": "sequence"
+              }
+            }
+          },
+          "type": "sequenceState"
+        }
+      },
+      "method": "POST",
+      "path": "/api/v2/sequenceStates"
+    },
+    {
+      "method": "POST",
+      "params": {
+        "cadence_id": "704",
+        "person_id": "3016",
+        "user_id": "9003"
+      },
+      "path": "/v2/cadence_memberships"
+    },
+    {
+      "method": "POST",
+      "params": {
+        "cadence_id": "701",
+        "person_id": "3003",
+        "user_id": "9002"
+      },
+      "path": "/v2/cadence_memberships"
+    },
+    {
+      "headers": {
+        "Content-Type": "application/vnd.api+json"
+      },
+      "json": {
+        "data": {
+          "relationships": {
+            "mailbox": {
+              "data": {
+                "id": 11,
+                "type": "mailbox"
+              }
+            },
+            "prospect": {
+              "data": {
+                "id": 2002,
+                "type": "prospect"
+              }
+            },
+            "sequence": {
+              "data": {
+                "id": 302,
+                "type": "sequence"
+              }
+            }
+          },
+          "type": "sequenceState"
+        }
+      },
+      "method": "POST",
+      "path": "/api/v2/sequenceStates"
+    },
+    {
+      "method": "POST",
+      "params": {
+        "cadence_id": "703",
+        "person_id": "3001",
+        "user_id": "9002"
+      },
+      "path": "/v2/cadence_memberships"
+    },
+    {
+      "headers": {
+        "Content-Type": "application/vnd.api+json"
+      },
+      "json": {
+        "data": {
+          "relationships": {
+            "mailbox": {
+              "data": {
+                "id": 11,
+                "type": "mailbox"
+              }
+            },
+            "prospect": {
+              "data": {
+                "id": 2036,
+                "type": "prospect"
+              }
+            },
+            "sequence": {
+              "data": {
+                "id": 301,
+                "type": "sequence"
+              }
+            }
+          },
+          "type": "sequenceState"
+        }
+      },
+      "method": "POST",
+      "path": "/api/v2/sequenceStates"
+    }
+  ],
+  "run_id": "run_42ef9765c04c"
+}

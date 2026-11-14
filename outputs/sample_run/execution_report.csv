@@ -1,0 +1,8 @@
+item_id,provider,sequence,result
+outreach:2001:301,outreach,OB - Pricing intent (3 steps),already_done
+outreach:2015:302,outreach,OB - Competitive displacement,already_done
+salesloft:3016:704,salesloft,Event follow-up,already_done
+salesloft:3003:701,salesloft,Pricing intent,reconciled
+outreach:2002:302,outreach,OB - Competitive displacement,enrolled
+salesloft:3001:703,salesloft,Trial assist,skipped_state_changed
+outreach:2036:301,outreach,OB - Pricing intent (3 steps),enrolled

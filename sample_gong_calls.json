@@ -1,0 +1,270 @@
+{
+  "_synthetic": "SYNTHETIC DATA. Fictional calls in the documented Gong v2 /v2/calls/extensive shape.",
+  "requestId": "synthetic-extensive",
+  "records": {
+    "totalRecords": 6,
+    "currentPageSize": 6,
+    "currentPageNumber": 0
+  },
+  "calls": [
+    {
+      "metaData": {
+        "id": "7001",
+        "url": "https://app.gong.io/call?id=7001",
+        "title": "Kestrel Bio - discovery",
+        "scheduled": "2026-11-09T15:00:00Z",
+        "started": "2026-11-09T15:00:00Z",
+        "duration": 1800,
+        "primaryUserId": "U-ALEX",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "W-1",
+        "isPrivate": false
+      },
+      "parties": [
+        {
+          "id": "7001-0",
+          "emailAddress": "alex.morgan@acmeco.example",
+          "name": "Alex Morgan",
+          "title": "",
+          "userId": "U-ALEX",
+          "speakerId": "S1",
+          "affiliation": "Internal"
+        },
+        {
+          "id": "7001-1",
+          "emailAddress": "leo.martin@kestrelbio.example",
+          "name": "Leo Martin",
+          "title": "",
+          "userId": "",
+          "speakerId": "S2",
+          "affiliation": "External"
+        }
+      ],
+      "content": {
+        "trackers": []
+      }
+    },
+    {
+      "metaData": {
+        "id": "7002",
+        "url": "https://app.gong.io/call?id=7002",
+        "title": "Pinecrest - intro",
+        "scheduled": "2026-10-05T16:00:00Z",
+        "started": "2026-10-05T16:00:00Z",
+        "duration": 1800,
+        "primaryUserId": "U-ALEX",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "W-1",
+        "isPrivate": false
+      },
+      "parties": [
+        {
+          "id": "7002-0",
+          "emailAddress": "jordan.lee@acmeco.example",
+          "name": "Jordan Lee",
+          "title": "",
+          "userId": "U-JORDAN",
+          "speakerId": "S3",
+          "affiliation": "Internal"
+        },
+        {
+          "id": "7002-1",
+          "emailAddress": "maya.singh@pinecrest.example",
+          "name": "Maya Singh",
+          "title": "",
+          "userId": "",
+          "speakerId": "S4",
+          "affiliation": "External"
+        }
+      ],
+      "content": {
+        "trackers": []
+      }
+    },
+    {
+      "metaData": {
+        "id": "7003",
+        "url": "https://app.gong.io/call?id=7003",
+        "title": "Stonebridge - discovery",
+        "scheduled": "2026-09-15T08:00:00Z",
+        "started": "2026-09-15T08:00:00Z",
+        "duration": 1800,
+        "primaryUserId": "U-ALEX",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "W-1",
+        "isPrivate": false
+      },
+      "parties": [
+        {
+          "id": "7003-0",
+          "emailAddress": "alex.morgan@acmeco.example",
+          "name": "Alex Morgan",
+          "title": "",
+          "userId": "U-ALEX",
+          "speakerId": "S1",
+          "affiliation": "Internal"
+        },
+        {
+          "id": "7003-1",
+          "emailAddress": "felix.wong@stonebridge.example",
+          "name": "Felix Wong",
+          "title": "",
+          "userId": "",
+          "speakerId": "S5",
+          "affiliation": "External"
+        }
+      ],
+      "content": {
+        "trackers": [
+          {
+            "id": "T-1",
+            "name": "Competitors",
+            "count": 1,
+            "type": "KEYWORD",
+            "occurrences": [
+              {
+                "startTime": 42.5,
+                "speakerId": "S5"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "metaData": {
+        "id": "7004",
+        "url": "https://app.gong.io/call?id=7004",
+        "title": "Stonebridge - marketing ops sync",
+        "scheduled": "2026-10-25T07:00:00Z",
+        "started": "2026-10-25T07:00:00Z",
+        "duration": 1800,
+        "primaryUserId": "U-ALEX",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "W-1",
+        "isPrivate": false
+      },
+      "parties": [
+        {
+          "id": "7004-0",
+          "emailAddress": "jordan.lee@acmeco.example",
+          "name": "Jordan Lee",
+          "title": "",
+          "userId": "U-JORDAN",
+          "speakerId": "S3",
+          "affiliation": "Internal"
+        },
+        {
+          "id": "7004-1",
+          "emailAddress": "hannah.lee@stonebridge.example",
+          "name": "Hannah Lee",
+          "title": "",
+          "userId": "",
+          "speakerId": "S6",
+          "affiliation": "External"
+        }
+      ],
+      "content": {
+        "trackers": []
+      }
+    },
+    {
+      "metaData": {
+        "id": "7005",
+        "url": "https://app.gong.io/call?id=7005",
+        "title": "Meadowsoft - follow-up",
+        "scheduled": "2026-10-20T18:00:00Z",
+        "started": "2026-10-20T18:00:00Z",
+        "duration": 1800,
+        "primaryUserId": "U-ALEX",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "W-1",
+        "isPrivate": false
+      },
+      "parties": [
+        {
+          "id": "7005-0",
+          "emailAddress": "jordan.lee@acmeco.example",
+          "name": "Jordan Lee",
+          "title": "",
+          "userId": "U-JORDAN",
+          "speakerId": "S3",
+          "affiliation": "Internal"
+        },
+        {
+          "id": "7005-1",
+          "emailAddress": "lucas.green@meadowsoft.example",
+          "name": "Lucas Green",
+          "title": "",
+          "userId": "",
+          "speakerId": "S7",
+          "affiliation": "External"
+        }
+      ],
+      "content": {
+        "trackers": []
+      }
+    },
+    {
+      "metaData": {
+        "id": "7006",
+        "url": "https://app.gong.io/call?id=7006",
+        "title": "Quarry Hill - procurement",
+        "scheduled": "2026-11-03T10:00:00Z",
+        "started": "2026-11-03T10:00:00Z",
+        "duration": 1800,
+        "primaryUserId": "U-ALEX",
+        "direction": "Conference",
+        "system": "Zoom",
+        "scope": "External",
+        "media": "Video",
+        "language": "eng",
+        "workspaceId": "W-1",
+        "isPrivate": false
+      },
+      "parties": [
+        {
+          "id": "7006-0",
+          "emailAddress": "alex.morgan@acmeco.example",
+          "name": "Alex Morgan",
+          "title": "",
+          "userId": "U-ALEX",
+          "speakerId": "S1",
+          "affiliation": "Internal"
+        },
+        {
+          "id": "7006-1",
+          "emailAddress": "procurement@quarryhill.example",
+          "name": "Procurement Desk",
+          "title": "",
+          "userId": "",
+          "speakerId": "S8",
+          "affiliation": "External"
+        }
+      ],
+      "content": {
+        "trackers": []
+      }
+    }
+  ]
+}

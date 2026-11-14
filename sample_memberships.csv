@@ -1,0 +1,10 @@
+# SYNTHETIC DATA. Current sequence/cadence memberships exported from the engagement tools.
+provider,email,sequence_name,state,updated_at
+outreach,ivy.nguyen@harbourpoint.example,OB - Category intent,active,2026-11-10T09:00:00Z
+salesloft,ben.carter@harbourpoint.example,Event follow-up,staged,2026-11-13T09:00:00Z
+outreach,ella.hart@brightlane.example,Event follow-up,finished,2026-08-01T09:00:00Z
+salesloft,liam.scott@cobaltworks.example,Category intent,completed,2026-07-01T09:00:00Z
+outreach,aria.patel@lumenforge.example,Event follow-up,opted_out,2026-03-01T09:00:00Z
+outreach,tom.baker@oakridge-logistics.example,Customer onboarding,active,2026-11-01T09:00:00Z
+salesloft,c.ward@quarryhill.example,Event follow-up,removed,2026-10-01T09:00:00Z
+outreach,someone.else@nowhere.example,Category intent,active,2026-11-05T09:00:00Z

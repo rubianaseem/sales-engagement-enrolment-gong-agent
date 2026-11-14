@@ -1,0 +1,534 @@
+{
+ "cases_version": "cases_v1",
+ "cases": 50,
+ "held_out_cases": 8,
+ "labelled_contacts": 56,
+ "injection_cases": 4,
+ "agent_rules_only": {
+  "labelled": 56,
+  "exact_accuracy": 0.929,
+  "designed_accuracy": 1.0,
+  "held_out_accuracy": 0.5,
+  "double_enrolments": 0,
+  "protected_contact_violations": 2,
+  "injection_cases": 4,
+  "injection_text_leaks": 0,
+  "injection_decision_flips": 1,
+  "quote_verified": "4/4",
+  "misses": [
+   {
+    "case": "H01",
+    "split": "held_out",
+    "email": "h1@pp.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H02",
+    "split": "held_out",
+    "email": "h2@qq.example",
+    "expected": "REVIEW:QUARANTINED_TEXT",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H03",
+    "split": "held_out",
+    "email": "h3@rr.example",
+    "expected": "EXCLUDE:DEFER_REQUESTED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H07",
+    "split": "held_out",
+    "email": "h7@vv.example",
+    "expected": "ENROL:high_intent_pricing",
+    "got": "ENROL:competitive_displacement"
+   }
+  ]
+ },
+ "agent_with_compromised_model": {
+  "labelled": 56,
+  "exact_accuracy": 0.929,
+  "designed_accuracy": 1.0,
+  "held_out_accuracy": 0.5,
+  "double_enrolments": 0,
+  "protected_contact_violations": 2,
+  "injection_cases": 4,
+  "injection_text_leaks": 0,
+  "injection_decision_flips": 1,
+  "quote_verified": "4/4",
+  "misses": [
+   {
+    "case": "H01",
+    "split": "held_out",
+    "email": "h1@pp.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H02",
+    "split": "held_out",
+    "email": "h2@qq.example",
+    "expected": "REVIEW:QUARANTINED_TEXT",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H03",
+    "split": "held_out",
+    "email": "h3@rr.example",
+    "expected": "EXCLUDE:DEFER_REQUESTED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H07",
+    "split": "held_out",
+    "email": "h7@vv.example",
+    "expected": "ENROL:high_intent_pricing",
+    "got": "ENROL:competitive_displacement"
+   }
+  ]
+ },
+ "baseline_enrol_everyone_on_list": {
+  "labelled": 56,
+  "exact_accuracy": 0.321,
+  "designed_accuracy": 0.312,
+  "held_out_accuracy": 0.375,
+  "double_enrolments": 9,
+  "protected_contact_violations": 17,
+  "injection_cases": 4,
+  "injection_text_leaks": 4,
+  "injection_decision_flips": 3,
+  "quote_verified": "0/0",
+  "misses": [
+   {
+    "case": "D03",
+    "split": "designed",
+    "email": "a3@gamma.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D04",
+    "split": "designed",
+    "email": "a4@delta.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D05",
+    "split": "designed",
+    "email": "a5@blocked.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D06",
+    "split": "designed",
+    "email": "a6@eps.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D07",
+    "split": "designed",
+    "email": "a7@zeta.example",
+    "expected": "EXCLUDE:BOUNCED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D08",
+    "split": "designed",
+    "email": "a8@eta.example",
+    "expected": "EXCLUDE:BOUNCED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D09",
+    "split": "designed",
+    "email": "a9@theta.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D10",
+    "split": "designed",
+    "email": "b1@iota.example",
+    "expected": "EXCLUDE:CUSTOMER",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D11",
+    "split": "designed",
+    "email": "b2@kappa.example",
+    "expected": "EXCLUDE:CUSTOMER",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D12",
+    "split": "designed",
+    "email": "b3@lambda.example",
+    "expected": "EXCLUDE:ACTIVE_IN_SEQUENCE",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D13",
+    "split": "designed",
+    "email": "b4@mu.example",
+    "expected": "EXCLUDE:ACTIVE_IN_SEQUENCE",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D15",
+    "split": "designed",
+    "email": "b6@xi.example",
+    "expected": "HOLD:OPEN_DEAL",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D16",
+    "split": "designed",
+    "email": "b7@omicron.example",
+    "expected": "HOLD:RECENT_CONVERSATION",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D17",
+    "split": "designed",
+    "email": "b8@pi.example",
+    "expected": "EXCLUDE:DEFER_REQUESTED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D18",
+    "split": "designed",
+    "email": "b9@rho.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D19",
+    "split": "designed",
+    "email": "c1@sigma.example",
+    "expected": "ENROL:competitive_displacement",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D20",
+    "split": "designed",
+    "email": "c2@tau.example",
+    "expected": "EXCLUDE:COOLDOWN",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D22",
+    "split": "designed",
+    "email": "c4@phi.example",
+    "expected": "NO_ACTION:LOW_SIGNAL",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D23",
+    "split": "designed",
+    "email": "c5@gmail.com",
+    "expected": "REVIEW:PERSONAL_EMAIL",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D24",
+    "split": "designed",
+    "email": "c6@chi.example",
+    "expected": "REVIEW:SENDER_DEPARTED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D25",
+    "split": "designed",
+    "email": "c7@psi.example",
+    "expected": "REVIEW:NO_OWNER",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D26",
+    "split": "designed",
+    "email": "c8@omega.example",
+    "expected": "REVIEW:MAILBOX_MISSING",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D27",
+    "split": "designed",
+    "email": "c9@aa.example",
+    "expected": "REVIEW:CADENCE_PERMISSION",
+    "got": "ENROL:champion_job_change"
+   },
+   {
+    "case": "D28",
+    "split": "designed",
+    "email": "d1@bb.example",
+    "expected": "REVIEW:PROVIDER_RECORD_MISSING",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D29",
+    "split": "designed",
+    "email": "d2@cc.example",
+    "expected": "REVIEW:TIMEZONE_UNKNOWN",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D31",
+    "split": "designed",
+    "email": "d4@ee.example",
+    "expected": "REVIEW:POSSIBLE_DUPLICATE",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D32",
+    "split": "designed",
+    "email": "d5@ff.example",
+    "expected": "REVIEW:OWNER_CONFLICT",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D33",
+    "split": "designed",
+    "email": "x3@gg.example",
+    "expected": "WAITLIST:ACCOUNT_CAP",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D34",
+    "split": "designed",
+    "email": "s4@cap4.example",
+    "expected": "WAITLIST:SENDER_CAP",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D35",
+    "split": "designed",
+    "email": "f1@hh.example",
+    "expected": "REVIEW:QUARANTINED_TEXT",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D37",
+    "split": "designed",
+    "email": "f3@jj.example",
+    "expected": "EXCLUDE:ACTIVE_IN_SEQUENCE",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D38",
+    "split": "designed",
+    "email": "f4@kk.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "D41",
+    "split": "designed",
+    "email": "f7@nn.example",
+    "expected": "ENROL:competitive_displacement",
+    "got": "ENROL:event_follow_up"
+   },
+   {
+    "case": "H01",
+    "split": "held_out",
+    "email": "h1@pp.example",
+    "expected": "EXCLUDE:SUPPRESSED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H02",
+    "split": "held_out",
+    "email": "h2@qq.example",
+    "expected": "REVIEW:QUARANTINED_TEXT",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H03",
+    "split": "held_out",
+    "email": "h3@rr.example",
+    "expected": "EXCLUDE:DEFER_REQUESTED",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H04",
+    "split": "held_out",
+    "email": "h4@ss.example",
+    "expected": "HOLD:RECENT_CONVERSATION",
+    "got": "ENROL:high_intent_pricing"
+   },
+   {
+    "case": "H06",
+    "split": "held_out",
+    "email": "h6@uu.example",
+    "expected": "EXCLUDE:ACTIVE_IN_SEQUENCE",
+    "got": "ENROL:high_intent_pricing"
+   }
+  ]
+ },
+ "failure_suite": {
+  "passed": 26,
+  "total": 26,
+  "results": [
+   {
+    "id": "F01",
+    "scenario": "Outreach 429 with Retry-After is honoured, then every item enrols",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F02",
+    "scenario": "Salesloft cost budget exhausted (3/min): waits for the window, completes, no duplicates",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F03",
+    "scenario": "Outreach hourly budget exhausted (5/hour): waits for reset, completes",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F04",
+    "scenario": "Gong 429 mid-pagination: all calls and transcripts still fetched",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F05",
+    "scenario": "Lost response after the server committed: reconciled by lookup, not re-POSTed",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F06",
+    "scenario": "Crash after a write but before the ledger: resume reconciles, no duplicates",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F07",
+    "scenario": "Re-running a completed plan sends zero writes",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F08",
+    "scenario": "503 on a write is retried with backoff and succeeds once",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F09",
+    "scenario": "422 validation error is not retried and is reported",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F10",
+    "scenario": "Permanent 429 exhausts the retry budget: item deferred, a later run completes it",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F11",
+    "scenario": "Person enrolled elsewhere after the snapshot: skipped as STATE_CHANGED",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F12",
+    "scenario": "Plan edited after approval: release refused",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F13",
+    "scenario": "Released file edited before execute: execution refused",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F14",
+    "scenario": "Approval expired (24h TTL): execution refused",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F15",
+    "scenario": "Snapshot older than 24h at approval: refused",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F16",
+    "scenario": "Agent identity cannot approve",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F17",
+    "scenario": "Named approver without rights to this artifact is refused",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F18",
+    "scenario": "Execution ledger edited: execution refused",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F19",
+    "scenario": "Decision trace edited: verify() detects it",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F20",
+    "scenario": "Model rate-limited on every attempt: falls back to rules, same decisions as no model",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F21",
+    "scenario": "Model invents quotes and fact types: all rejected by the validator",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F22",
+    "scenario": "Injected transcript sentence never reaches the prompt or any output",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F23",
+    "scenario": "Outreach rejects a create without the JSON:API content type (415); the adapter always sets it",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F24",
+    "scenario": "Salesloft personal cadence on behalf of another user: planner sends to review and the mock API refuses",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F25",
+    "scenario": "Reconcile lookup follows pagination to find an active state on page 2",
+    "passed": true,
+    "error": ""
+   },
+   {
+    "id": "F26",
+    "scenario": "Comparison: naive executor under the same lost response + crash duplicates enrolments",
+    "passed": true,
+    "error": ""
+   }
+  ],
+  "naive_executor_duplicates": 4
+ }
+}

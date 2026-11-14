@@ -1,0 +1,43 @@
+{
+  "artifacts": {
+    "brief.md": {
+      "approvable": false,
+      "sha256": "65487c32a79376d6d5d5c60b3f18bbdf7c6f2a68c2266d721d7f14cc86a62839"
+    },
+    "crm_proposals.csv": {
+      "approvable": true,
+      "sha256": "60350aae597c29cd68e1ef25bed858d4f83530c2a04dcd313309c1b3d8809941"
+    },
+    "decisions.csv": {
+      "approvable": false,
+      "sha256": "7d7a044695a34e082c97b17a3315a358881c5d4eadb8d6eadd1c7411e7c1dd35"
+    },
+    "enrolment_plan.csv": {
+      "approvable": false,
+      "sha256": "e19a0dfd74fa7a950d7db3c637a2f90435e0a60560c8f2b97d58202cbeb7cf28"
+    },
+    "enrolment_plan.json": {
+      "approvable": true,
+      "sha256": "be7f73d5e3170693cb3c36ae799672602143eb50f9599d736b3485bbe2660e0b"
+    },
+    "review_queue.csv": {
+      "approvable": false,
+      "sha256": "0b499aa892bdd42dc863763e38550312766fec97f4e68d05c0ce2a22d7f05dfd"
+    }
+  },
+  "exported_at": "2026-11-14T08:30:00Z",
+  "generated_at": "2026-11-14T10:00:00Z",
+  "input_sha256": {
+    "sample_crm_contacts.csv": "d4b1b78b23af7d4b216d8cb74d6d04e7da396a30b673a7e32377bdcd3508724d",
+    "sample_export_manifest.json": "4bc80ac9881648d6ea8ffd02d30b661dac075dece328f37eab8d4e8d5e0544d0",
+    "sample_gong_calls.json": "1d47ada377ada92895e334a436e6d84cccfb3db34b628a45de5e845a54b959de",
+    "sample_gong_transcripts.json": "dcdab879713a7b5a77b4c4f267ff549f9588ed6760699869624814e686fd655e",
+    "sample_memberships.csv": "4d0dfb9564a983da7083cdf77aad57384f536e20befdbcaab5c1232427572b07",
+    "sample_owners.csv": "6be1de42380dbfc94009e3d342e62dd41a560ae193518033c76c4c988264ab30",
+    "sample_signals.csv": "156b8b65cb70562e23916d1e46a681a9dbd171ece370aa5061ace719dc5ea890",
+    "sample_suppression.csv": "be30e6f9b1eb1f1695ea8e8b2814477645b627476e240c6bea909e77ef516ca7"
+  },
+  "policy_version": "enrolment_policy.v1",
+  "run_id": "run_42ef9765c04c",
+  "stale": false
+}

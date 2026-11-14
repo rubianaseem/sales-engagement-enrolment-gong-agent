@@ -1,0 +1,26 @@
+{
+  "version": "enrolment_policy.v1",
+  "signal_min_score": 60,
+  "signal_max_age_days": 30,
+  "cooldown_days": 30,
+  "recent_call_days": 14,
+  "defer_days": 90,
+  "competitor_window_days": 180,
+  "gong_lookback_days": 180,
+  "max_new_per_sender_per_run": 4,
+  "max_per_account_per_run": 2,
+  "snapshot_max_age_hours": 24,
+  "approval_ttl_hours": 24,
+  "business_hours": {"start_hour": 9, "end_hour": 17, "weekdays": [0, 1, 2, 3, 4]},
+  "active_states": {
+    "outreach": ["pending", "active", "paused"],
+    "salesloft": ["processing", "staged", "active", "scheduled", "pending"]
+  },
+  "customer_account_types": ["customer", "customer - active", "partner"],
+  "customer_lifecycle_stages": ["customer", "evangelist"],
+  "personal_domains": ["gmail.com", "googlemail.com", "outlook.com", "hotmail.com", "yahoo.com", "icloud.com", "proton.me"],
+  "competitors": ["Northwind Signals", "Contoso Engage", "Fabrikam Reach"],
+  "country_single_tz": {"GB": "Europe/London", "UK": "Europe/London", "IE": "Europe/Dublin", "DE": "Europe/Berlin",
+                        "FR": "Europe/Paris", "NL": "Europe/Amsterdam", "ES": "Europe/Madrid", "IN": "Asia/Kolkata",
+                        "SG": "Asia/Singapore", "AE": "Asia/Dubai"}
+}

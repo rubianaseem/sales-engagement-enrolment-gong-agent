@@ -1,0 +1,41 @@
+== 1. Plan (rules only, no ANTHROPIC_API_KEY)
+run run_42ef9765c04c: 33 candidates -> ENROL 7, EXCLUDE 11, HOLD 2, NO_ACTION 2, REVIEW 9, WAITLIST 2
+Gong pull: 6 calls, 6 transcripts, 6 pages, 1 retry after 429
+  felix.wong@stonebridge.example     ENROL:competitive_displacement
+  hannah.lee@stonebridge.example     ENROL:event_follow_up
+  lucas.green@meadowsoft.example     EXCLUDE:SUPPRESSED
+  leo.martin@kestrelbio.example      HOLD:RECENT_CONVERSATION
+  noah.james@westerly.example        REVIEW:CADENCE_PERMISSION
+plan: 7 enrolments (Counter({'outreach': 4, 'salesloft': 3}))
+first Outreach request: {"mailbox": {"data": {"id": 11, "type": "mailbox"}}, "prospect": {"data": {"id": 2001, "type": "prospect"}}, "sequence": {"data": {"id": 301, "type": "sequence"}}}
+first Salesloft request: {"cadence_id": "704", "person_id": "3016", "user_id": "9003"}
+
+== 2. Approval gate
+  REFUSED (execute before approval): enrolment_plan.json has not been released; approve and release it first
+  REFUSED (agent identity approves): 'agent' is an agent/service identity and can never approve
+  REFUSED (approve with a wrong hash): hash does not match the file on disk; review the current file and use its hash
+  REFUSED (approve 30h after export (stale)): snapshot is 31.5 hours old (limit 24); re-export and re-run
+  REFUSED (revops-lead approves the plan): approver 'revops-lead' may not approve enrolment_plan.json
+  approved by SDR Manager (synthetic) (hash be7f73d5e317...), expires 2026-11-15T10:05:00Z
+  REFUSED (one edit after approval): file changed after approval (hash mismatch); approval is void
+  released the unchanged plan
+
+== 3. Execute against mock Outreach/Salesloft (429, lost response, crash, resume)
+  meanwhile a rep manually adds person 3001 to another cadence (plan item salesloft:3001:703)
+  SIMULATED CRASH: crash after write 3, before the ledger recorded it
+  resume: {'enrolled': 2, 'reconciled': 1, 'already_done': 3, 'skipped_state_changed': 1, 'failed': 0, 'deferred_rate_limited': 0, 'retries': 0, 'writes_sent': 2}
+  re-run: writes sent 0, already done 6, skipped 1
+  ledger events: {'done': 6, 'intent': 6, 'lost_response': 1, 'retry': 1, 'skipped': 2}; virtual seconds waited: 30
+  duplicate enrolments in mock accounts: 0
+  REFUSED (execute 30h later): approval expired; review and approve again
+
+== 4. Compromised model on the transcript with an injected instruction
+  sentences quarantined before the prompt: 1; injected text in prompt: False
+  model facts: 1 passed the validator (already found by rules), rejected ['injection_in_output', 'quote_not_found']
+
+== 5. Verify hash chains
+  decision_trace.jsonl     ok (41 records)
+  approvals.jsonl          ok (2 records)
+  execution_ledger.jsonl   ok (16 records)
+
+Outputs copied to outputs/sample_run/. Nothing was sent, enrolled or written to any real system.

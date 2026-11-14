@@ -1,0 +1,26 @@
+{
+  "_comment": "Synthetic ids. Map each play to a sequence (Outreach) and a cadence (Salesloft). team_cadence false means a personal cadence: Salesloft only lets you add on behalf of its owner.",
+  "signal_to_play": {
+    "pricing_page": "high_intent_pricing",
+    "competitor_comparison": "competitive_displacement",
+    "product_trial_started": "trial_assist",
+    "webinar_attended": "event_follow_up",
+    "job_change": "champion_job_change",
+    "g2_category_intent": "intent_general"
+  },
+  "play_priority": ["competitive_displacement", "high_intent_pricing", "trial_assist", "champion_job_change", "event_follow_up", "intent_general"],
+  "plays": {
+    "high_intent_pricing": {"outreach": {"sequence_id": 301, "name": "OB - Pricing intent (3 steps)"},
+                             "salesloft": {"cadence_id": 701, "name": "Pricing intent", "team_cadence": true}},
+    "competitive_displacement": {"outreach": {"sequence_id": 302, "name": "OB - Competitive displacement"},
+                                  "salesloft": {"cadence_id": 702, "name": "Competitive displacement", "team_cadence": true}},
+    "trial_assist": {"outreach": {"sequence_id": 303, "name": "PLG - Trial assist"},
+                     "salesloft": {"cadence_id": 703, "name": "Trial assist", "team_cadence": true}},
+    "event_follow_up": {"outreach": {"sequence_id": 304, "name": "Event follow-up"},
+                        "salesloft": {"cadence_id": 704, "name": "Event follow-up", "team_cadence": true}},
+    "champion_job_change": {"outreach": {"sequence_id": 305, "name": "Champion moved company"},
+                            "salesloft": {"cadence_id": 705, "name": "Champion moved (Priya's personal)", "team_cadence": false, "owner_user_id": 9002}},
+    "intent_general": {"outreach": {"sequence_id": 306, "name": "Category intent"},
+                       "salesloft": {"cadence_id": 706, "name": "Category intent", "team_cadence": true}}
+  }
+}

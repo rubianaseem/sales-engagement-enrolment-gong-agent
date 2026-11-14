@@ -1,0 +1,8 @@
+# SYNTHETIC DATA. Sales users and their engagement tool identities.
+owner_email,name,status,team,engagement_tool,outreach_mailbox_id,salesloft_user_id,timezone
+alex.morgan@acmeco.example,Alex Morgan,active,SDR EMEA,outreach,11,,Europe/London
+priya.shah@acmeco.example,Priya Shah,active,SDR NA,salesloft,,9002,America/Chicago
+jordan.lee@acmeco.example,Jordan Lee,active,SDR NA,salesloft,,9003,America/Denver
+sam.taylor@acmeco.example,Sam Taylor,departed,SDR EMEA,outreach,12,,Europe/London
+chris.evans@acmeco.example,Chris Evans,active,AE EMEA,outreach,,,Europe/London
+dana.white@acmeco.example,Dana White,active,AE EMEA,outreach,14,,Europe/London

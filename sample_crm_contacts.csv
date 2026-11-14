@@ -1,0 +1,38 @@
+# SYNTHETIC DATA. Fictional people and .example domains. Not real contacts.
+contact_id,email,first_name,last_name,company,company_domain,title,owner_email,lifecycle_stage,account_type,open_deal_id,open_deal_owner_email,email_opt_out,hard_bounced,timezone,country,last_sequence_finished_at,outreach_prospect_id,salesloft_person_id,updated_at
+C-1001,ella.hart@brightlane.example,Ella,Hart,Brightlane,brightlane.example,Head of RevOps,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,2026-08-01,2001,,2026-11-10
+C-1002,ELLA.HART@brightlane.example ,Ella,Hart,Brightlane Ltd,brightlane.example,,alex.morgan@acmeco.example,lead,,,,,,,GB,,,,2026-09-02
+C-1003,  Marco.Ricci@QuarryHill.example,Marco,Ricci,Quarry Hill,quarryhill.example,VP Sales,alex.morgan@acmeco.example,lead,Prospect,,,no,,,DE,,2002,,2026-11-01
+C-1004,nina.okafor@tallyworks.example,Nina,Okafor,Tallyworks,tallyworks.example,Ops Manager,priya.shah@acmeco.example,lead,Prospect,,,,,America/Chicago,US,,,3001,2026-11-05
+C-1005,owen.price@tallyworks.example,Owen,Price,Tallyworks,tallyworks.example,Sales Director,priya.shah@acmeco.example,lead,Prospect,,,,,America/Chicago,US,,,3002,2026-11-05
+C-1006,lily.chen@tallyworks.example,Lily,Chen,Tallyworks,tallyworks.example,CRO,priya.shah@acmeco.example,lead,Prospect,,,,,America/New_York,US,,,3003,2026-11-05
+C-1007,raj.patel@ferncastle.example,Raj,Patel,Ferncastle,ferncastle.example,CFO,alex.morgan@acmeco.example,lead,Prospect,,,Yes,,Europe/London,GB,,2007,,2026-10-20
+C-1008,grace.kim@ferncastle.example,Grace,Kim,Ferncastle,ferncastle.example,RevOps Analyst,alex.morgan@acmeco.example,lead,Prospect,,,,hard,Europe/London,GB,,2008,,2026-10-20
+C-1009,tom.baker@oakridge-logistics.example,Tom,Baker,Oakridge Logistics,oakridge-logistics.example,COO,alex.morgan@acmeco.example,customer,Customer - Active,,,,,Europe/London,GB,,2009,,2026-10-01
+C-1010,ivy.nguyen@harbourpoint.example,Ivy,Nguyen,Harbour Point,harbourpoint.example,Head of Sales,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/Dublin,IE,,2010,,2026-11-02
+C-1011,ben.carter@harbourpoint.example,Ben,Carter,Harbour Point,harbourpoint.example,Sales Ops,priya.shah@acmeco.example,lead,Prospect,,,,,Europe/Dublin,IE,,,3011,2026-11-02
+C-1012,zoe.adams@kestrelbio.example,Zoe,Adams,Kestrel Bio,kestrelbio.example,VP Commercial,alex.morgan@acmeco.example,opportunity,Prospect,D-881,dana.white@acmeco.example,,,Europe/London,GB,,2012,,2026-11-08
+C-1013,leo.martin@kestrelbio.example,Leo,Martin,Kestrel Bio,kestrelbio.example,Director RevOps,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2013,,2026-11-09
+C-1014,maya.singh@pinecrest.example,Maya,Singh,Pinecrest,pinecrest.example,Head of Growth,jordan.lee@acmeco.example,lead,Prospect,,,,,America/Denver,US,,,3014,2026-10-06
+C-1015,felix.wong@stonebridge.example,Felix,Wong,Stonebridge,stonebridge.example,Sales Ops Lead,alex.morgan@acmeco.example,lead,Prospect,,,,,Asia/Singapore,SG,,2015,,2026-09-20
+C-1016,hannah.lee@stonebridge.example,Hannah,Lee,Stonebridge,stonebridge.example,Marketing Ops,jordan.lee@acmeco.example,lead,Prospect,,,,,Asia/Singapore,SG,,,3016,2026-10-26
+C-1017,sophie.turner@gmail.com,Sophie,Turner,Freelance,,Consultant,alex.morgan@acmeco.example,lead,,,,,,Europe/London,GB,,2017,,2026-11-03
+C-1018,jack.wilson@larchmont.example,Jack,Wilson,Larchmont,larchmont.example,VP Ops,sam.taylor@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2018,,2026-10-15
+C-1019,emma.davis@larchmont.example,Emma,Davis,Larchmont,larchmont.example,RevOps Manager,chris.evans@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2019,,2026-10-15
+C-1020,noah.james@westerly.example,Noah,James,Westerly,westerly.example,Head of Sales,jordan.lee@acmeco.example,lead,Prospect,,,,,America/Los_Angeles,US,,,3020,2026-11-06
+C-1021,olivia.brown@westerly.example,Olivia,Brown,Westerly,westerly.example,SDR Manager,jordan.lee@acmeco.example,lead,Prospect,,,,,America/Los_Angeles,US,,,3021,2026-11-06
+C-1022,liam.scott@cobaltworks.example,Liam,Scott,Cobaltworks,cobaltworks.example,CTO,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/Amsterdam,NL,,2022,,2026-09-25
+C-1023,ava.clark@cobaltworks.example,Ava,Clark,Cobaltworks,cobaltworks.example,VP Marketing,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/Amsterdam,NL,2026-11-04,2023,,2026-11-04
+C-1024,mia.lopez@redfernhealth.example,Mia,Lopez,Redfern Health,redfernhealth.example,Ops Director,jordan.lee@acmeco.example,lead,Prospect,,,,,,US,,,3024,2026-11-07
+C-1025,ethan.hall@redfernhealth.example,Ethan,Hall,Redfern Health,redfernhealth.example,Head of RevOps,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,,,2026-11-07
+C-1026,chloe.ward@quarryhill.example,Chloe,Ward,Quarry Hill,quarryhill.example,Marketing Director,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/Berlin,DE,,2026,,2026-11-01
+C-1027,c.ward@quarryhill.example,Chloe,Ward,Quarry Hill,quarryhill.example,Marketing Director,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/Berlin,DE,,2027,,2026-10-01
+C-1028,daniel.reed@brightlane.example,Daniel,Reed,Brightlane,brightlane.example,Sales Manager,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2028,,2026-11-10
+C-1029,isla.morris@pinecrest.example,Isla,Morris,Pinecrest,pinecrest.example,CEO,jordan.lee@acmeco.example,lead,Prospect,,,,,America/Denver,US,,,3029,2026-11-01
+C-1030,kai.berg@northwindsignals.example,Kai,Berg,Northwind Signals,northwindsignals.example,Product Manager,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/Berlin,DE,,2030,,2026-11-01
+C-1031,lucas.green@meadowsoft.example,Lucas,Green,Meadowsoft,meadowsoft.example,VP Revenue,jordan.lee@acmeco.example,lead,Prospect,,,,,America/New_York,US,,,3031,2026-10-21
+C-1032,aria.patel@lumenforge.example,Aria,Patel,Lumenforge,lumenforge.example,Head of Ops,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2032,,2026-11-11
+C-1033,henry.fox@lumenforge.example,Henry,Fox,Lumenforge,lumenforge.example,RevOps Lead,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2033,,2026-11-11
+C-1036,ruby.hayes@lumenforge.example,Ruby,Hayes,Lumenforge,lumenforge.example,Sales Director,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2036,,2026-11-11
+C-1034,jade.ross@vantagemill.example,Jade,Ross,Vantage Mill,vantagemill.example,Sales Ops,alex.morgan@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,2034,,2026-11-12
+C-1035,jade.ross@vantagemill.example,Jade,Ross,Vantage Mill,vantagemill.example,Sales Ops,priya.shah@acmeco.example,lead,Prospect,,,,,Europe/London,GB,,,3035,2026-10-12

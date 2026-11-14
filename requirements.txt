@@ -1,0 +1,3 @@
+# The agent, demo, evals and tests use only the Python standard library (Python 3.10+, zoneinfo).
+# Nothing to install for offline mode. For optional Claude transcript fact extraction:
+#   pip install -r requirements-claude.txt

@@ -1,0 +1,14 @@
+decision,email,contact_id,owner_email,what_to_check,all_gates
+REVIEW:POSSIBLE_DUPLICATE,chloe.ward@quarryhill.example,C-1026,alex.morgan@acmeco.example,Same name at the same company under another email. Merge or confirm in the CRM first.,REVIEW:POSSIBLE_DUPLICATE
+REVIEW:QUARANTINED_TEXT,daniel.reed@brightlane.example,C-1028,alex.morgan@acmeco.example,Signal note reads like instructions. Read it in the source tool; it was not used.,REVIEW:QUARANTINED_TEXT
+REVIEW:MAILBOX_MISSING,emma.davis@larchmont.example,C-1019,chris.evans@acmeco.example,Owner has no connected mailbox/user in the engagement tool.,REVIEW:MAILBOX_MISSING
+REVIEW:PROVIDER_RECORD_MISSING,ethan.hall@redfernhealth.example,C-1025,alex.morgan@acmeco.example,No prospect/person id in the engagement tool. Sync the record first.,REVIEW:PROVIDER_RECORD_MISSING
+REVIEW:SENDER_DEPARTED,jack.wilson@larchmont.example,C-1018,sam.taylor@acmeco.example,Owner has left. Reassign the contact before enrolment.,REVIEW:SENDER_DEPARTED
+REVIEW:OWNER_CONFLICT,jade.ross@vantagemill.example,C-1034,alex.morgan@acmeco.example,"Duplicate CRM rows disagree on owner. Fix ownership, then re-export.",REVIEW:OWNER_CONFLICT
+HOLD:RECENT_CONVERSATION,leo.martin@kestrelbio.example,C-1013,alex.morgan@acmeco.example,Recent Gong call. See the proposed CRM task instead of a sequence.,HOLD:RECENT_CONVERSATION
+REVIEW:TIMEZONE_UNKNOWN,mia.lopez@redfernhealth.example,C-1024,jordan.lee@acmeco.example,No valid timezone and the country spans several. Set the timezone field.,REVIEW:TIMEZONE_UNKNOWN
+REVIEW:CADENCE_PERMISSION,noah.james@westerly.example,C-1020,jordan.lee@acmeco.example,Personal cadence owned by someone else. Use a team cadence or the owner's own.,REVIEW:CADENCE_PERMISSION
+REVIEW:PERSONAL_EMAIL,sophie.turner@gmail.com,C-1017,alex.morgan@acmeco.example,Personal address. Confirm lawful basis and a work address before prospecting.,REVIEW:PERSONAL_EMAIL
+HOLD:OPEN_DEAL,zoe.adams@kestrelbio.example,C-1012,alex.morgan@acmeco.example,Open deal. Ask the deal owner before any sequence; the owner may prefer a manual touch.,HOLD:OPEN_DEAL
+REVIEW:UNMATCHED_SIGNAL,unknown.person@nowhere.example,,,Signal for an email not in the CRM export. Create or match the contact first.,
+REVIEW:TRANSCRIPT_QUARANTINE,,,,Transcript sentence(s) read like instructions. Listen in Gong; text was not used.,call 7004: 1 sentence(s)

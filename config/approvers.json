@@ -1,0 +1,9 @@
+{
+  "_comment": "Named people who may approve each artifact. Agent and service identities are blocked forever.",
+  "approvers": {
+    "rubia": {"name": "Rubia Naseem (GTM Engineering)", "artifacts": ["enrolment_plan.json", "crm_proposals.csv"]},
+    "sdr-manager": {"name": "SDR Manager (synthetic)", "artifacts": ["enrolment_plan.json"]},
+    "revops-lead": {"name": "RevOps Lead (synthetic)", "artifacts": ["crm_proposals.csv"]}
+  },
+  "blocked_identities": ["agent", "enrol-agent", "claude", "service-account", "automation", "n8n", "zapier"]
+}
