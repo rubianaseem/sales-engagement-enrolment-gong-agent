@@ -1,3 +1,5 @@
+> This project now lives in https://github.com/rubianaseem/gtm-engineering
+
 # Sales Engagement Enrolment + Gong Agent
 
 **Turns intent signals and Gong call outcomes into a gated Outreach or Salesloft enrolment plan plus CRM note and task proposals. Built against public API docs and run against local mocks, it enrols nobody and writes nothing to your CRM.**
